@@ -10,8 +10,9 @@
         Form not loading? <a href="{{ c.form_url }}" target="_blank" rel="noopener">Donate on Zeffy</a>.
       </p>
     </div>
-    <div class="campaign__form" style="height: {{ c.embed_height | default: 900 }}px">
+    <div class="campaign__form" style="position: relative; height: {{ c.embed_height | default: 900 }}px">
       <iframe title="Donation form powered by Zeffy"
+              style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0"
               src="{{ c.embed_url }}"
               loading="lazy"
               allowpaymentrequest
